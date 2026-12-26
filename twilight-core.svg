@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-66 -66 132 132" width="132" height="132" fill="none">
+<title>Twilight reactor</title>
+<defs><radialGradient id="a"><stop stop-color="#fff6d1"/><stop offset=".34" stop-color="#ffca87"/><stop offset=".65" stop-color="#df87ff" stop-opacity=".46"/><stop offset="1" stop-color="#9652ed" stop-opacity="0"/></radialGradient></defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.spin{animation:spin 18s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}}
+@keyframes pulse{from{opacity:.46}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<circle r="52" fill="#16162f" stroke="#8964c1" stroke-width="4"/>
+<circle r="48" stroke="#ffc575" stroke-width="2" stroke-dasharray="39 11.265"/>
+<circle r="44" stroke="#542c74" stroke-width="4"/>
+<circle r="65" fill="url(#a)" class="pulse"/>
+<g class="spin"><circle r="36" stroke="#f6a0bc" stroke-width="9" stroke-dasharray="13.85 5"/><circle r="36" stroke="#ffe8bd" stroke-width="4" stroke-dasharray="13.85 5"/><circle r="27" stroke="#be94ff" stroke-width="2" stroke-dasharray="20 8.274"/></g>
+<path d="M-21 -12H21L0 22Z" stroke="#ffecc8" stroke-width="4" stroke-linejoin="round" fill="#7c3b84"/>
+<path d="M-13 -8H13L0 14Z" fill="#fff4dc"/>
+</svg>
