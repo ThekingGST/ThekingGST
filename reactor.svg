@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-420 -66 840 132" width="840" height="132" fill="none">
+<title>Reactor core with red and gold circuit traces</title>
+<defs><radialGradient id="a"><stop stop-color="#edffff"/><stop offset=".34" stop-color="#52efff"/><stop offset=".65" stop-color="#13bcf9" stop-opacity=".46"/><stop offset="1" stop-color="#137afa" stop-opacity="0"/></radialGradient></defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.spin{animation:spin 18s linear infinite}.pulse{animation:pulse 2.8s ease-in-out infinite alternate}.flow{animation:flow 3s linear infinite}}
+@keyframes pulse{from{opacity:.46}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-102}}
+</style>
+<g><path d="M52 0h80l16 -16h117l11 11h130" stroke="#8b71c6" stroke-width="2"/><path d="M62 7h82l13 -13h80" stroke="#47cfe4" stroke-width="2"/><path d="M66 -7h55l14 -14h-55z" fill="#9c243f"/><path d="M78 -11h39l6 -6H84z" fill="#e65551"/><path d="M144 -23h61" stroke="#e9ab52" stroke-width="3"/><circle cx="236" cy="-6" r="3" fill="#74efff"/><path d="M280 -5h102" stroke="#51e3ff" stroke-width="3" stroke-dasharray="12 90" class="flow"/></g><g transform="scale(-1 1)"><path d="M52 0h80l16 -16h117l11 11h130" stroke="#8b71c6" stroke-width="2"/><path d="M62 7h82l13 -13h80" stroke="#47cfe4" stroke-width="2"/><path d="M66 -7h55l14 -14h-55z" fill="#9c243f"/><path d="M78 -11h39l6 -6H84z" fill="#e65551"/><path d="M144 -23h61" stroke="#e9ab52" stroke-width="3"/><circle cx="236" cy="-6" r="3" fill="#74efff"/><path d="M280 -5h102" stroke="#51e3ff" stroke-width="3" stroke-dasharray="12 90" class="flow"/></g>
+<circle r="52" fill="#16162f" stroke="#bc3644" stroke-width="4"/>
+<circle r="48" stroke="#ffc575" stroke-width="2" stroke-dasharray="39 11.265"/>
+<circle r="44" stroke="#7c263e" stroke-width="4"/>
+<circle r="65" fill="url(#a)" class="pulse"/>
+<g class="spin"><circle r="36" stroke="#73ebff" stroke-width="9" stroke-dasharray="13.85 5"/><circle r="36" stroke="#e8ffff" stroke-width="4" stroke-dasharray="13.85 5"/><circle r="27" stroke="#55deff" stroke-width="2" stroke-dasharray="20 8.274"/></g>
+<path d="M-21 -12H21L0 22Z" stroke="#b9fcff" stroke-width="4" stroke-linejoin="round" fill="#086d9b"/>
+<path d="M-13 -8H13L0 14Z" fill="#f5ffff"/>
+</svg>
