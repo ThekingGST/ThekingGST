@@ -1,20 +1,13 @@
-<img src="./traversal.svg" width="100%" alt="Sai Teja Gavuji — AI tools and visual computing. A graph lights up as an algorithm finds a path." />
+<img src="./nightfall.svg" width="100%" alt="Hello, world! I'm Sai Teja. A cat watches a shooting star over a mountain lake." />
 
-I like building tools that let you **see how something works**. In [DSA Notebook](https://github.com/ThekingGST/DSA-Notebook), you can rewind an algorithm to the exact step where it stopped making sense. In [Matrix Lab](https://github.com/ThekingGST/Matrix-Lab), you can wire operations together and watch the numbers change.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2300&amp;pause=1700&amp;color=A579E8&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=48&amp;lines=Student+by+day.;Side+quests+by+night.;Currently+following+my+curiosity." width="420" alt="Student by day. Side quests by night." />
+</p>
 
-I study data science at SNIST in Hyderabad and co-founded **Stayo**, a hostel discovery and management platform used by 10 hostels.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,pytorch,git&amp;theme=dark" width="270" alt="Python, JavaScript, TypeScript, React, PyTorch and Git" />
+</p>
 
-## Selected work
-
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| **[DSA Notebook](https://github.com/ThekingGST/DSA-Notebook)** | Describe an algorithm in plain English, then step through it on a whiteboard. | TypeScript, React, Excalidraw |
-| **[AI Suite](https://github.com/ThekingGST/AI-SUITE)** | Work with a local AI assistant that can index a codebase and propose edits across files. | Python, Ollama, SQLite |
-| **[DQN-Atari](https://github.com/ThekingGST/DQN-Atari)** | Train a neural network to play Breakout using just the pixels on screen. | PyTorch, Gymnasium, OpenCV |
-| **[Matrix Lab](https://github.com/ThekingGST/Matrix-Lab)** | Connect matrices on a canvas to solve systems of equations or explore eigenvalues. | Python, PySide6, NumPy |
-
-## Beyond the code
-
-I've been on both sides of a hackathon. I led 30 coordinators for Technidhi, which brought together over 400 teams, and my team took **first place at ROBOVEDA ’26**.
-
-If you're working on local AI or a better way to teach algorithms, [let’s talk on LinkedIn ↗](https://www.linkedin.com/in/saiteja-gavuji/).
+<p align="center">
+  <a href="https://www.linkedin.com/in/saiteja-gavuji/"><img src="https://img.shields.io/badge/Say%20hello%20on%20LinkedIn-513482?style=for-the-badge" alt="Say hello on LinkedIn" /></a>
+</p>
