@@ -5,14 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,pytorch,git&amp;theme=dark" width="270" alt="Python, JavaScript, TypeScript, React, PyTorch and Git" />
+  <img align="middle" src="https://skillicons.dev/icons?i=python,js,ts&amp;theme=dark" width="108" alt="Python, JavaScript and TypeScript" />
+  <img align="middle" src="./twilight-core.svg" width="50" alt="Pulsing twilight reactor" />
+  <img align="middle" src="https://skillicons.dev/icons?i=react,pytorch,git&amp;theme=dark" width="108" alt="React, PyTorch and Git" />
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/saiteja-gavuji/"><img src="https://img.shields.io/badge/Say%20hello%20on%20LinkedIn-513482?style=for-the-badge" alt="Say hello on LinkedIn" /></a>
-</p>
-
-<img src="./reactor.svg" width="100%" alt="Glowing cyan reactor with red and gold circuitry" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThekingGST/ThekingGST/snake/snake-dark.svg" />
