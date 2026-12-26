@@ -12,6 +12,8 @@
   <a href="https://www.linkedin.com/in/saiteja-gavuji/"><img src="https://img.shields.io/badge/Say%20hello%20on%20LinkedIn-513482?style=for-the-badge" alt="Say hello on LinkedIn" /></a>
 </p>
 
+<img src="./reactor.svg" width="100%" alt="Glowing cyan reactor with red and gold circuitry" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThekingGST/ThekingGST/snake/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/ThekingGST/ThekingGST/snake/snake.svg" width="100%" alt="A snake weaving through my GitHub contribution calendar" />
